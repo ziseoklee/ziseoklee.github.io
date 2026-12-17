@@ -146,7 +146,8 @@
 				publications.forEach(pub => {
 					const item = document.createElement("li");
 					const journalOrBook = pub.journal || pub.booktitle || "";
-					item.innerHTML = `<i><a href="${pub.url || '#'}">${pub.title}</a></i>, ${pub.author}, ${journalOrBook} (${pub.year})`;
+					const venue = journalOrBook.includes(pub.year) ? journalOrBook : `${journalOrBook} (${pub.year})`.trim();
+					item.innerHTML = `<i><a href="${pub.url || '#'}">${pub.title}</a></i>, ${pub.author}, ${venue}`;
 
 					const lowerJournal = journalOrBook.toLowerCase();
 

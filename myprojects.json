@@ -1,5 +1,11 @@
 [
   {
+    "url": "/projects/RCPT/",
+    "image": "/projects/RCPT/static/images/fitting-risk.png",
+    "title": "Risk-Calibrated Proposal Transport for Finite-Particle Diffusion Steering (ICLR 2027)",
+    "description": "RCPT estimates how much of a diffusion steering update to keep without extra model calls."
+  },
+  {
     "url": "https://ziseoklee.github.io/projects/ACE/",
     "image": "/projects/ACE/static/images/figure1.png",
     "title": "On the Collapse of Generative Paths: A Criterion and Correction for Diffusion Steering (ICML 2026)",
