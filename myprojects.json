@@ -20,7 +20,7 @@
   {
     "url": "https://shjo-april.github.io/ISAC/",
     "image": "/assets/images/project-cards/isac.webp",
-    "title": "ISAC: Training-Free Instance-to-Semantic Attention Control for Improving Multi-Instance Generation (ECCV 2026)",
+    "title": "ISAC: Training-Free Instance-to-Semantic Attention Control for Multi-Instance Generation (ECCV 2026)",
     "description": "ISAC stabilizes object layouts in self-attention, then binds each object to its prompt to improve multi-instance image generation."
   },
   {
