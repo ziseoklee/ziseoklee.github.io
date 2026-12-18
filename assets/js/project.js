@@ -1,31 +1,3 @@
-const fittedTitle = document.querySelector('[data-fit-title]');
-
-if (fittedTitle) {
-  const wideLayout = window.matchMedia('(min-width: 96rem)');
-
-  function fitTitle() {
-    if (!wideLayout.matches) return;
-
-    let smallest = 2;
-    let largest = 6;
-    for (let step = 0; step < 9; step++) {
-      const size = (smallest + largest) / 2;
-      fittedTitle.style.setProperty('--project-title-size', `${size}rem`);
-      const lineHeight = parseFloat(getComputedStyle(fittedTitle).lineHeight);
-
-      if (fittedTitle.getBoundingClientRect().height <= 2 * lineHeight + 0.1) {
-        smallest = size;
-      } else {
-        largest = size;
-      }
-    }
-    fittedTitle.style.setProperty('--project-title-size', `${smallest}rem`);
-  }
-
-  wideLayout.addEventListener('change', fitTitle);
-  document.fonts.ready.then(fitTitle);
-}
-
 document.querySelectorAll('[data-project-animation]').forEach((figure) => {
   const image = figure.querySelector('img');
   const button = figure.querySelector('[data-animation-toggle]');

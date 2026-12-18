@@ -166,16 +166,10 @@
 
 .project-hero h1 {
   margin: 0 0 1.5rem;
-  font-size: clamp(2.25rem, 4.2vw, 4.35rem);
+  font-size: clamp(2.25rem, 4.2vw, 4rem);
   line-height: 1.05;
   letter-spacing: -0.025em;
   text-wrap: balance;
-}
-
-@media (min-width: 96rem) {
-  .project-hero [data-fit-title] {
-    font-size: var(--project-title-size, 3.25rem);
-  }
 }
 
 .project-page .project .project-venue {
